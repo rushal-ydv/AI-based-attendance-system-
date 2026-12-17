@@ -28,13 +28,16 @@ This is a complete AI-powered attendance system that runs entirely through `main
 ├── attendance.csv          # Attendance records
 └── test_integration.py     # Integration test script
 ```
-### Team 
+### Team MAMBERS 
 1.**RUSHAL KUMAR YADAV**:
 AI-powered attendance system using Face Recognition and Fast API for automated attendance tracking.
+
 2.**RAKESH YADAV**:
 Frontend: Developed the user interface and integrated it with Fast API backend APIs for seamless communication.
+
 3.**AKANKSHA TIWARI**:
 Computer Vision: Implemented real-time face detection using YOLO and OpenCV for automated attendance tracking.
+
 4.**PRICE**:
 Backend Development: Developed REST APIs using Fast API and managed database operations and application logic.
 
